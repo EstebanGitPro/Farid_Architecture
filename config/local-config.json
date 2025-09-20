@@ -1,0 +1,26 @@
+{
+    "environment": "local",
+    "database": {
+        "driver": "mysql",
+        "host": "localhost",
+        "port": "3306",
+        "username": "root",
+        "password": "root",
+        "name": "test",
+        "url": ""
+    },
+    "server": {
+        "port": "8080",
+        "host": "localhost"
+    },
+    "resend": {
+        "api_key": "re:dev:your-api-key",
+        "from_email": "re:dev:your-from-email"
+    },
+    "jwt": {
+        "secret_key": "your-secret-key"
+    },
+    "verification": {
+        "base_url": "http://localhost:8080"
+    }
+}

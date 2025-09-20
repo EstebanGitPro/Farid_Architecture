@@ -1,0 +1,27 @@
+meta {
+  name: Create Person
+  type: http
+  seq: 1
+}
+
+request {
+  method: POST
+  url: http://localhost:8085/v1/motogo/users
+  headers: {
+    Content-Type: application/json
+    Accept: application/json
+  }
+  body: json
+  payload: """
+  {
+    "identity_number": "1234567890",
+    "first_name": "Juan",
+    "last_name": "Pérez",
+    "second_last_name": "García",
+    "email": "juan.perez@example.com",
+    "phone_number": "+573001112233",
+    "password": "Secret123!",
+    "role": "user"
+  }
+  """
+}
